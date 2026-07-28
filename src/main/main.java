@@ -8,7 +8,11 @@ public class main {
 
         prueba obj = new prueba();
 
+        obj.saludar();
 
         obj.Edad(15);
+        /* 
+        hola
+        */
     }
 }
